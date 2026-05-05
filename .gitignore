@@ -1,0 +1,25 @@
+# macOS and editor noise
+.DS_Store
+._*
+*~
+
+# KiCad local/session files
+*.lck
+*.kicad_prl
+*-backups/
+Untitled-backups/
+
+# Local Codex/history/cache files
+.history/
+__pycache__/
+*.py[cod]
+
+# Local routing/runtime downloads
+freerouting-executable.jar
+
+# Obsolete intermediate exports retained locally only
+Untitled-routed-failed.kicad_pcb
+Untitled-placement-only.kicad_pro
+fab/gerbers/
+fab/drill/
+fab/Untitled-fab-current.zip

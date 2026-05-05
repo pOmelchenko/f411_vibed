@@ -1,0 +1,30 @@
+ERC report (2026-05-06T00:29:10, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'USBLC6-2SC6' doesn't match copy in library 'Power_Protection'
+    ; warning
+    @(77.47 mm, 67.31 mm): Symbol U2 [USBLC6-2SC6]
+[lib_symbol_mismatch]: Symbol 'LD1117S50TR_SOT223' doesn't match copy in library 'Regulator_Linear'
+    ; warning
+    @(48.26 mm, 118.11 mm): Symbol U3 [LD1117S50TR_SOT223]
+[lib_symbol_mismatch]: Symbol 'AP2112K-3.3' doesn't match copy in library 'Regulator_Linear'
+    ; warning
+    @(78.74 mm, 138.43 mm): Symbol U4 [AP2112K-3.3]
+[lib_symbol_mismatch]: Symbol 'STM32F411RETx' doesn't match copy in library 'MCU_ST_STM32F4'
+    ; warning
+    @(154.94 mm, 105.41 mm): Symbol U1 [STM32F411RETx]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 201.93 mm): Label 'VDD'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(262.89 mm, 204.47 mm): Label 'U5V'
+
+ ** ERC messages: 6  Errors 0  Warnings 6
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
